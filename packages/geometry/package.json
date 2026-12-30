@@ -1,0 +1,13 @@
+{
+  "name": "@kukan/geometry",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "robust-predicates": "^3.0.3"
+  }
+}
